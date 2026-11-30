@@ -59,7 +59,7 @@ Comecei soldando placas aos 15 anos, num curso técnico de Eletrônica, e hoje c
 **Embarcados e hardware**<br />
 <img src="https://img.shields.io/badge/STM32-03234B?style=for-the-badge&logo=stmicroelectronics&logoColor=white" alt="STM32" />
 <img src="https://img.shields.io/badge/ESP32-E7352C?style=for-the-badge&logo=espressif&logoColor=white" alt="ESP32" />
-<img src="https://img.shields.io/badge/Texas%20Instruments-CC0000?style=for-the-badge&logo=texasinstruments&logoColor=white" alt="Texas Instruments" />
+<img src="https://img.shields.io/badge/MSP430%20%C2%B7%20Texas%20Instruments-CC0000?style=for-the-badge&logo=texasinstruments&logoColor=white" alt="MSP430 da Texas Instruments" />
 <img src="https://img.shields.io/badge/Arduino-00878F?style=for-the-badge&logo=arduino&logoColor=white" alt="Arduino" />
 <img src="https://img.shields.io/badge/FreeRTOS-1BA346?style=for-the-badge&logoColor=white" alt="FreeRTOS" />
 <img src="https://img.shields.io/badge/Raspberry%20Pi-A22846?style=for-the-badge&logo=raspberrypi&logoColor=white" alt="Raspberry Pi" />
