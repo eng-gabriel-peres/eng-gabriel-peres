@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="300" viewBox="0 0 860 300" role="img" aria-label="Números de Gabriel Peres no GitHub">
+  <style>
+    .t { opacity: 0; animation: up .7s cubic-bezier(.23,1,.32,1) forwards; }
+    @keyframes up { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
+    @media (prefers-reduced-motion: reduce) { .t { animation: none; opacity: 1; } }
+  </style>
+  <rect width="860" height="300" rx="20" fill="#07080a" stroke="#24282c"/>
+  <rect x="24" y="30" width="12" height="12" rx="2.5" fill="none" stroke="#b8f24a" stroke-width="2"/>
+  <text x="46" y="41" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="13" letter-spacing="1.2" fill="#9a9e95">EM NÚMEROS · INCLUI OS REPOSITÓRIOS PRIVADOS DA EMPRESA</text>
+  
+  <g class="t" style="animation-delay:0.15s">
+    <rect x="24" y="74" width="194" height="92" rx="14" fill="#0f1113" stroke="#24282c"/>
+    <text x="42" y="124" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="34" font-weight="800" fill="#f2f3ee">2.086</text>
+    <rect x="42" y="136" width="18" height="3" rx="1.5" fill="#b8f24a"/>
+    <text x="42" y="154" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="11.5" fill="#9a9e95">COMMITS</text>
+  </g>
+  <g class="t" style="animation-delay:0.23s">
+    <rect x="232" y="74" width="194" height="92" rx="14" fill="#0f1113" stroke="#24282c"/>
+    <text x="250" y="124" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="34" font-weight="800" fill="#f2f3ee">567</text>
+    <rect x="250" y="136" width="18" height="3" rx="1.5" fill="#b8f24a"/>
+    <text x="250" y="154" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="11.5" fill="#9a9e95">PRS MERGEADAS</text>
+  </g>
+  <g class="t" style="animation-delay:0.31s">
+    <rect x="440" y="74" width="194" height="92" rx="14" fill="#0f1113" stroke="#24282c"/>
+    <text x="458" y="124" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="34" font-weight="800" fill="#f2f3ee">490</text>
+    <rect x="458" y="136" width="18" height="3" rx="1.5" fill="#b8f24a"/>
+    <text x="458" y="154" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="11.5" fill="#9a9e95">ISSUES ENTREGUES</text>
+  </g>
+  <g class="t" style="animation-delay:0.39s">
+    <rect x="648" y="74" width="194" height="92" rx="14" fill="#0f1113" stroke="#24282c"/>
+    <text x="666" y="124" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="34" font-weight="800" fill="#f2f3ee">515 mil</text>
+    <rect x="666" y="136" width="18" height="3" rx="1.5" fill="#b8f24a"/>
+    <text x="666" y="154" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="11.5" fill="#9a9e95">LINHAS ESCRITAS</text>
+  </g>
+  <g class="t" style="animation-delay:0.47s">
+    <rect x="24" y="180" width="194" height="92" rx="14" fill="#0f1113" stroke="#24282c"/>
+    <text x="42" y="230" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="34" font-weight="800" fill="#f2f3ee">93</text>
+    <rect x="42" y="242" width="18" height="3" rx="1.5" fill="#b8f24a"/>
+    <text x="42" y="260" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="11.5" fill="#9a9e95">NOTA ELITE · ENGENHARIA</text>
+  </g>
+  <g class="t" style="animation-delay:0.55s">
+    <rect x="232" y="180" width="194" height="92" rx="14" fill="#0f1113" stroke="#24282c"/>
+    <text x="250" y="230" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="34" font-weight="800" fill="#f2f3ee">100%</text>
+    <rect x="250" y="242" width="18" height="3" rx="1.5" fill="#b8f24a"/>
+    <text x="250" y="260" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="11.5" fill="#9a9e95">ENTREGAS NO PRAZO</text>
+  </g>
+  <g class="t" style="animation-delay:0.63s">
+    <rect x="440" y="180" width="194" height="92" rx="14" fill="#0f1113" stroke="#24282c"/>
+    <text x="458" y="230" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="34" font-weight="800" fill="#f2f3ee">99%</text>
+    <rect x="458" y="242" width="18" height="3" rx="1.5" fill="#b8f24a"/>
+    <text x="458" y="260" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="11.5" fill="#9a9e95">PRS COM TESTE</text>
+  </g>
+  <g class="t" style="animation-delay:0.71s">
+    <rect x="648" y="180" width="194" height="92" rx="14" fill="#0f1113" stroke="#24282c"/>
+    <text x="666" y="230" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="34" font-weight="800" fill="#f2f3ee">2</text>
+    <rect x="666" y="242" width="18" height="3" rx="1.5" fill="#e8b64a"/>
+    <text x="666" y="260" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="11.5" fill="#9a9e95">GOLDEN FLAGS SEGUIDAS</text>
+  </g>
+</svg>

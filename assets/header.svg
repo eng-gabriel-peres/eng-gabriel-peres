@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="250" viewBox="0 0 860 250" role="img" aria-label="Gabriel Peres, engenheiro full stack, do sinal ao sistema">
+  <defs>
+    <linearGradient id="name" gradientUnits="userSpaceOnUse" x1="330" y1="0" x2="530" y2="0">
+      <stop offset="0" stop-color="#b8f24a"/>
+      <stop offset="0.55" stop-color="#e0b25a"/>
+      <stop offset="1" stop-color="#e09a5a"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.78" cy="0.5" r="0.45">
+      <stop offset="0" stop-color="#b8f24a" stop-opacity="0.18"/>
+      <stop offset="1" stop-color="#b8f24a" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M28 0H0V28" fill="none" stroke="#ffffff" stroke-opacity="0.04"/>
+    </pattern>
+    <linearGradient id="fade" x1="0" x2="1">
+      <stop offset="0" stop-color="#fff" stop-opacity="1"/>
+      <stop offset="0.7" stop-color="#fff" stop-opacity="0"/>
+    </linearGradient>
+    <mask id="gridmask"><rect width="860" height="250" fill="url(#fade)"/></mask>
+    <clipPath id="frame"><rect width="860" height="250" rx="20"/></clipPath>
+  </defs>
+  <style>
+    .k { font: 500 13px 'SFMono-Regular', Consolas, 'Liberation Mono', monospace; letter-spacing: 1.6px; fill: #9a9e95; }
+    .n { font: 900 66px 'Segoe UI', 'Helvetica Neue', Arial, sans-serif; letter-spacing: -1px; }
+    .r { font: 600 19px 'Segoe UI', 'Helvetica Neue', Arial, sans-serif; fill: #d6d9d0; }
+    .role { opacity: 0; animation: role 12s infinite; }
+    .role:nth-of-type(2) { animation-delay: 4s; }
+    .role:nth-of-type(3) { animation-delay: 8s; }
+    @keyframes role { 0% { opacity: 0; transform: translateY(6px); } 4%, 29% { opacity: 1; transform: none; } 33%, 100% { opacity: 0; transform: translateY(-6px); } }
+    .led { animation: blink 1.6s steps(1) infinite; }
+    @keyframes blink { 50% { opacity: 0.2; } }
+    @media (prefers-reduced-motion: reduce) { .role, .led { animation: none; } .role:first-of-type { opacity: 1; } }
+  </style>
+
+  <g clip-path="url(#frame)">
+    <rect width="860" height="250" fill="#07080a"/>
+    <rect width="860" height="250" fill="url(#grid)" mask="url(#gridmask)"/>
+    <rect width="860" height="250" fill="url(#glow)"/>
+
+    <!-- órbita -->
+    <g transform="translate(670 125)">
+      <ellipse rx="140" ry="46" fill="none" stroke="#b8f24a" stroke-opacity="0.35" stroke-dasharray="3 6" transform="rotate(-14)"/>
+      <ellipse rx="98" ry="30" fill="none" stroke="#e09a5a" stroke-opacity="0.25" transform="rotate(10)"/>
+      <circle r="30" fill="#0f1113" stroke="#24282c"/>
+      <circle r="30" fill="none" stroke="#b8f24a" stroke-opacity="0.25"/>
+      <path d="M-30 0a30 10 0 0 0 60 0" fill="none" stroke="#b8f24a" stroke-opacity="0.18"/>
+      <!-- satélite em órbita -->
+      <g transform="rotate(-14)"><g>
+        <animateMotion dur="9s" repeatCount="indefinite" rotate="0" path="M140 0A140 46 0 1 1 -140 0A140 46 0 1 1 140 0" />
+        <g>
+          <rect x="-26" y="-4" width="16" height="8" rx="1" fill="#1d3a6e" stroke="#7fb2ff" stroke-opacity="0.7"/>
+          <rect x="10" y="-4" width="16" height="8" rx="1" fill="#1d3a6e" stroke="#7fb2ff" stroke-opacity="0.7"/>
+          <rect x="-8" y="-8" width="16" height="16" rx="2" fill="#c9cbc4" stroke="#f2f3ee"/>
+          <circle class="led" cx="4" cy="-4" r="2" fill="#b8f24a"/>
+        </g>
+      </g></g>
+      <text x="0" y="96" text-anchor="middle" class="k" font-size="11">LINK UP · 412 KM</text>
+    </g>
+
+    <!-- texto -->
+    <rect x="40" y="42" width="12" height="12" rx="2.5" fill="none" stroke="#b8f24a" stroke-width="2"/>
+    <text x="62" y="53" class="k">ENGENHEIRO FULL STACK · DO SINAL AO SISTEMA</text>
+    <text x="38" y="128" class="n" fill="#f2f3ee">GABRIEL <tspan fill="url(#name)">PERES</tspan></text>
+    <g>
+      <text x="40" y="172" class="r role">Backend multitenant em NestJS, Prisma e PostgreSQL</text>
+      <text x="40" y="172" class="r role">Firmware de nanossatélite em C/C++ com STM32</text>
+      <text x="40" y="172" class="r role">Dados e IA: pipelines, LLMs e agentes</text>
+    </g>
+    <text x="40" y="212" class="k" font-size="12">FLORIANÓPOLIS · BRASIL</text>
+  </g>
+  <rect x="0.5" y="0.5" width="859" height="249" rx="19.5" fill="none" stroke="#24282c"/>
+</svg>
